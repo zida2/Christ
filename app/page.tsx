@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useState } from 'react'
+import { useState } from 'react'
 import HeroSection from '@/components/HeroSection'
 import Navigation from '@/components/Navigation'
 import PortfolioSection from '@/components/PortfolioSection'
@@ -14,6 +14,7 @@ import ContactSection from '@/components/ContactSection'
 import LoadingScreen from '@/components/LoadingScreen'
 import FloatingCTA from '@/components/FloatingCTA'
 import ScrollProgress from '@/components/ScrollProgress'
+import LanguageSwitcher from '@/components/LanguageSwitcher'
 
 export default function Home() {
   const [isLoading, setIsLoading] = useState(true)
@@ -24,6 +25,7 @@ export default function Home() {
       {!isLoading && (
         <main className="relative bg-black">
           <ScrollProgress />
+          <LanguageSwitcher />
           <Navigation />
           <FloatingCTA />
           <HeroSection />
