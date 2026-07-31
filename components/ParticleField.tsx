@@ -19,12 +19,12 @@ export default function ParticleField() {
     const particleCount = 100
 
     class Particle {
-      x: number
-      y: number
-      size: number
-      speedX: number
-      speedY: number
-      color: string
+      x: number = 0
+      y: number = 0
+      size: number = 1
+      speedX: number = 0
+      speedY: number = 0
+      color: string = 'rgba(0, 243, 255, 0.8)'
 
       constructor() {
         if (!canvas) return
