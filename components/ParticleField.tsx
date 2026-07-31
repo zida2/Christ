@@ -27,6 +27,7 @@ export default function ParticleField() {
       color: string
 
       constructor() {
+        if (!canvas) return
         this.x = Math.random() * canvas.width
         this.y = Math.random() * canvas.height
         this.size = Math.random() * 2 + 0.5
@@ -38,6 +39,7 @@ export default function ParticleField() {
       }
 
       update() {
+        if (!canvas) return
         this.x += this.speedX
         this.y += this.speedY
 
