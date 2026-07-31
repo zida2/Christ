@@ -166,7 +166,7 @@ export default function ContactSection() {
                 
                 <div className="grid grid-cols-2 gap-4">
                   {[
-                    { name: 'Facebook', url: '#', icon: '📘' },
+                    { name: 'Facebook', url: 'https://web.facebook.com/search/top?q=impact%20vision', icon: '📘' },
                     { name: 'Instagram', url: '#', icon: '📷' },
                     { name: 'YouTube', url: '#', icon: '▶️' },
                     { name: 'TikTok', url: '#', icon: '🎵' },

@@ -19,33 +19,30 @@ export default function AboutSection() {
             className="relative"
           >
             <div className="relative aspect-square glass rounded-3xl overflow-hidden">
-              <div className="absolute inset-0 bg-gradient-to-br from-cyber-blue/20 via-cyber-purple/20 to-cyber-pink/20"></div>
-              
-              {/* Animated Elements */}
-              <div className="relative h-full flex items-center justify-center">
-                <motion.div
-                  animate={{
-                    rotate: [0, 360],
-                  }}
-                  transition={{
-                    duration: 20,
-                    repeat: Infinity,
-                    ease: 'linear',
-                  }}
-                  className="w-64 h-64 border-2 border-cyber-blue/30 rounded-full"
-                />
-                <motion.div
-                  animate={{
-                    rotate: [360, 0],
-                  }}
-                  transition={{
-                    duration: 15,
-                    repeat: Infinity,
-                    ease: 'linear',
-                  }}
-                  className="absolute w-48 h-48 border-2 border-cyber-purple/30 rounded-full"
-                />
+              {/* Profile Image */}
+              <div className="absolute inset-0 flex items-center justify-center p-8">
+                <div className="relative w-full h-full rounded-2xl overflow-hidden border-2 border-cyber-blue/30">
+                  {/* Photo placeholder - Remplacez 'gilchrist-profile.jpg' par le nom de votre fichier */}
+                  <img 
+                    src="/gilchrist-profile.jpg" 
+                    alt="Gilchrist Compaoré"
+                    className="w-full h-full object-cover"
+                    onError={(e) => {
+                      // Fallback si l'image n'existe pas encore
+                      e.currentTarget.style.display = 'none';
+                      const parent = e.currentTarget.parentElement;
+                      if (parent) {
+                        parent.innerHTML = '<div class="w-full h-full bg-gradient-to-br from-cyber-blue/20 via-cyber-purple/20 to-cyber-pink/20 flex items-center justify-center"><span class="text-6xl">🎬</span></div>';
+                      }
+                    }}
+                  />
+                  {/* Overlay gradient */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent"></div>
+                </div>
               </div>
+              
+              {/* Decorative border */}
+              <div className="absolute inset-0 border-2 border-cyber-purple/20 rounded-3xl"></div>
             </div>
           </motion.div>
 
@@ -62,47 +59,47 @@ export default function AboutSection() {
               viewport={{ once: true }}
               className="mb-6"
             >
-              <span className="text-cyber-blue text-sm tracking-[0.3em] font-semibold">ABOUT THE ARTIST</span>
+              <span className="text-cyber-blue text-sm tracking-[0.3em] font-semibold">À PROPOS</span>
             </motion.div>
 
             <h2 className="text-5xl md:text-7xl font-display font-bold mb-8">
-              <span className="gradient-text">Between technology</span>
+              <span className="gradient-text">Gilchrist</span>
               <br />
-              <span className="text-white">and imagination,</span>
-              <br />
-              <span className="text-white/60">I create visual</span>
-              <br />
-              <span className="gradient-text">experiences.</span>
+              <span className="gradient-text">Compaoré</span>
             </h2>
+
+            <p className="text-2xl text-white/80 mb-8 font-light">
+              Vidéaste & Créateur de Contenus Visuels
+            </p>
 
             <div className="space-y-6 text-white/70 leading-relaxed">
               <p>
-                As a Motion Designer and 3D Artist, I specialize in crafting immersive visual narratives 
-                that push the boundaries of digital storytelling. My work exists at the intersection of 
-                cinema, technology, and art.
+                Vidéaste professionnel basé à Ouagadougou, je suis spécialisé dans le montage vidéo, 
+                la création de spots publicitaires et la production de contenus visuels percutants 
+                pour entreprises, artistes et organisations.
               </p>
 
               <p>
-                With over a decade of experience working with world-leading brands, I've developed a 
-                unique approach that combines technical mastery with artistic vision. Every project is 
-                an opportunity to create something unforgettable.
+                Avec plus de 5 ans d&apos;expérience, j&apos;ai travaillé avec des clients prestigieux 
+                au Burkina Faso et dans la sous-région. Mon objectif : transformer vos idées en vidéos 
+                qui captivent et marquent les esprits.
               </p>
 
               <p className="text-cyber-blue font-semibold">
-                &quot;I don&apos;t just animate pixels. I orchestrate emotions through motion.&quot;
+                &quot;Chaque projet est une opportunité de raconter une histoire unique à travers l&apos;image.&quot;
               </p>
             </div>
 
             {/* Skills */}
             <div className="mt-12 space-y-6">
-              <h3 className="text-xl font-bold text-white mb-4">Mastery</h3>
+              <h3 className="text-xl font-bold text-white mb-4">Compétences</h3>
               
               <div className="space-y-4">
                 {[
-                  { name: 'After Effects', level: 98 },
-                  { name: 'Cinema 4D', level: 95 },
-                  { name: 'Blender', level: 92 },
-                  { name: 'Unreal Engine', level: 88 },
+                  { name: 'Premiere Pro', level: 95 },
+                  { name: 'After Effects', level: 90 },
+                  { name: 'DaVinci Resolve', level: 85 },
+                  { name: 'Photoshop', level: 88 },
                 ].map((skill) => (
                   <div key={skill.name}>
                     <div className="flex justify-between mb-2">
