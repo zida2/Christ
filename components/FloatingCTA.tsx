@@ -2,9 +2,11 @@
 
 import { motion, AnimatePresence } from 'framer-motion'
 import { useState, useEffect } from 'react'
+import { useLanguage } from '@/contexts/LanguageContext'
 
 export default function FloatingCTA() {
   const [isVisible, setIsVisible] = useState(false)
+  const { t } = useLanguage()
 
   useEffect(() => {
     const handleScroll = () => {
@@ -53,7 +55,7 @@ export default function FloatingCTA() {
             />
 
             <span className="relative z-10 flex items-center space-x-2">
-              <span>DÉMARRER UN PROJET</span>
+              <span>{t('cta.startProject')}</span>
               <motion.span
                 animate={{ x: [0, 5, 0] }}
                 transition={{ duration: 1, repeat: Infinity }}

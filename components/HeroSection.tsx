@@ -2,12 +2,11 @@
 
 import { useEffect, useRef, useState } from 'react'
 import { motion } from 'framer-motion'
-import ParticleField from './ParticleField'
-import Scene3D from './Scene3D'
+import { useLanguage } from '@/contexts/LanguageContext'
 
 export default function HeroSection() {
   const [isLoaded, setIsLoaded] = useState(false)
-  const videoRef = useRef<HTMLVideoElement>(null)
+  const { t } = useLanguage()
 
   useEffect(() => {
     setIsLoaded(true)
@@ -35,7 +34,7 @@ export default function HeroSection() {
             GILCHRIST COMPAORÉ
           </h1>
           <p className="text-xl md:text-2xl text-cyber-blue mt-4 tracking-wide">
-            Vidéaste Professionnel
+            {t('hero.subtitle')}
           </p>
         </motion.div>
 
@@ -47,11 +46,11 @@ export default function HeroSection() {
           className="mb-12 max-w-4xl mx-auto"
         >
           <p className="text-2xl md:text-4xl font-light leading-tight tracking-wide">
-            <span className="text-white/60">Je transforme vos </span>
-            <span className="glow-blue font-semibold">IDÉES</span>
+            <span className="text-white/60">{t('hero.quote1')} </span>
+            <span className="glow-blue font-semibold">{t('hero.quote2')}</span>
             <br />
-            <span className="text-white/60">en </span>
-            <span className="glow-purple font-semibold">VIDÉOS PERCUTANTES</span>
+            <span className="text-white/60">{t('hero.quote3')} </span>
+            <span className="glow-purple font-semibold">{t('hero.quote4')}</span>
           </p>
         </motion.div>
 
@@ -86,7 +85,7 @@ export default function HeroSection() {
             />
             
             <span className="relative z-10 flex items-center space-x-3">
-              <span>DÉCOUVRIR MON TRAVAIL</span>
+              <span>{t('hero.cta')}</span>
               <motion.span
                 animate={{ x: [0, 5, 0] }}
                 transition={{ duration: 1.5, repeat: Infinity }}
@@ -114,7 +113,7 @@ export default function HeroSection() {
             transition={{ duration: 2, repeat: Infinity, ease: 'easeInOut' }}
             className="flex flex-col items-center space-y-2 text-white/40"
           >
-            <span className="text-xs tracking-widest">SCROLL</span>
+            <span className="text-xs tracking-widest">{t('hero.scroll')}</span>
             <div className="w-px h-16 bg-gradient-to-b from-cyber-blue to-transparent"></div>
           </motion.div>
         </motion.div>
