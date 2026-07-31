@@ -103,7 +103,7 @@ export default function AboutSection() {
               </p>
 
               <p className="text-cyber-blue font-semibold">
-                "I don't just animate pixels. I orchestrate emotions through motion."
+                &quot;I don&apos;t just animate pixels. I orchestrate emotions through motion.&quot;
               </p>
             </div>
 

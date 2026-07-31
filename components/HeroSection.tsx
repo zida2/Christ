@@ -83,7 +83,7 @@ export default function HeroSection() {
           className="mb-12 max-w-4xl mx-auto"
         >
           <p className="text-2xl md:text-4xl font-light leading-tight tracking-wide">
-            <span className="text-white/60">I DON'T CREATE </span>
+            <span className="text-white/60">I DON&apos;T CREATE </span>
             <span className="glow-blue font-semibold">MOTION</span>
             <span className="text-white/60">.</span>
             <br />

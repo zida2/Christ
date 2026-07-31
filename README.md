@@ -4,13 +4,36 @@ Un portfolio web immersif et futuriste pour Motion Designer de niveau internatio
 
 ## ✨ Caractéristiques
 
+### 🎨 Design & Expérience
+- **Écran de Chargement Animé** : Introduction spectaculaire avec barre de progression
 - **Design Cyberpunk Artistique** : Interface sombre avec effets lumineux, particules et profondeur 3D
 - **Animations Cinématiques** : Transitions fluides inspirées des studios Hollywood
 - **Expérience 3D Interactive** : Scènes Three.js avec particules et effets WebGL
-- **Performance Optimisée** : Next.js 14 avec App Router
-- **Animations Avancées** : GSAP et Framer Motion
-- **Cursor Personnalisé** : Interaction futuriste unique
-- **Smooth Scrolling** : Navigation fluide et naturelle
+- **Cursor Personnalisé** : Double cursor avec effets de glow et mouse follower
+- **Smooth Scrolling** : Navigation fluide et naturelle avec barre de progression
+
+### 📱 Sections Premium
+1. **Hero Section** - Introduction épique avec 3D et particules
+2. **Video Showreel** - Présentation vidéo avec stats impressionnantes
+3. **Portfolio** - 6 projets majeurs (Apple, Netflix, Nike, Tesla, Sony, Spotify)
+4. **Experiments** - Galerie d'expérimentations créatives
+5. **Testimonials** - Avis clients avec carousel animé
+6. **About** - Présentation artistique avec skills animées
+7. **Awards** - Timeline des récompenses internationales
+8. **Services** - 6 services détaillés avec animations
+9. **Contact** - Formulaire sophistiqué avec infos de contact
+
+### 🚀 Fonctionnalités Avancées
+- **Loading Screen** : Animation de chargement avec progression 0-100%
+- **Scroll Progress** : Indicateur circulaire et barre de progression
+- **Social Media Bar** : Barre latérale fixe avec liens sociaux
+- **Floating CTA** : Bouton flottant "Start a Project" apparaissant au scroll
+- **Mouse Follower** : Effet de lumière suivant le curseur
+- **Glitch Effects** : Effets de glitch subtils sur les textes
+- **Interactive Background** : Fond réagissant au mouvement de la souris
+- **Testimonials Carousel** : Système de témoignages avec navigation
+- **Awards Timeline** : Timeline verticale des récompenses
+- **Video Showreel** : Section dédiée avec statistiques
 
 ## 🚀 Technologies
 
