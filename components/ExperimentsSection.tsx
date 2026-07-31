@@ -46,29 +46,9 @@ export default function ExperimentsSection() {
   const [activeExperiment, setActiveExperiment] = useState<number | null>(null)
 
   return (
-    <section id="experiments" className="relative py-32 overflow-hidden">
-      {/* Animated Background */}
-      <div className="absolute inset-0">
-        <div className="absolute inset-0 bg-gradient-to-b from-cyber-dark via-purple-950/20 to-cyber-dark"></div>
-        <motion.div
-          className="absolute inset-0 opacity-30"
-          animate={{
-            backgroundPosition: ['0% 0%', '100% 100%'],
-          }}
-          transition={{
-            duration: 20,
-            repeat: Infinity,
-            ease: 'linear',
-          }}
-          style={{
-            backgroundImage: `
-              linear-gradient(rgba(181, 55, 242, 0.1) 2px, transparent 2px),
-              linear-gradient(90deg, rgba(181, 55, 242, 0.1) 2px, transparent 2px)
-            `,
-            backgroundSize: '100px 100px',
-          }}
-        />
-      </div>
+    <section id="experiments" className="relative py-32 overflow-hidden bg-black">
+      {/* Background */}
+      <div className="absolute inset-0 bg-black" />
 
       <div className="relative z-10 container mx-auto px-6">
         {/* Section Header */}

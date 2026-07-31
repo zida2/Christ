@@ -52,9 +52,9 @@ export default function ServicesSection() {
   const [activeService, setActiveService] = useState<number | null>(null)
 
   return (
-    <section id="services" className="relative py-32 overflow-hidden">
+    <section id="services" className="relative py-32 overflow-hidden bg-black">
       {/* Background */}
-      <div className="absolute inset-0 bg-gradient-to-b from-cyber-dark via-purple-950/10 to-cyber-dark"></div>
+      <div className="absolute inset-0 bg-black"></div>
 
       <div className="relative z-10 container mx-auto px-6">
         {/* Section Header */}

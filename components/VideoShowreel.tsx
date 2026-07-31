@@ -7,9 +7,9 @@ export default function VideoShowreel() {
   const [isPlaying, setIsPlaying] = useState(false)
 
   return (
-    <section className="relative py-32 overflow-hidden">
+    <section className="relative py-32 overflow-hidden bg-black">
       {/* Background */}
-      <div className="absolute inset-0 bg-gradient-to-b from-cyber-dark via-black to-cyber-dark" />
+      <div className="absolute inset-0 bg-black" />
 
       <div className="relative z-10 container mx-auto px-6">
         {/* Section Header */}

@@ -12,7 +12,7 @@ module.exports = {
           blue: '#00f3ff',
           purple: '#b537f2',
           pink: '#ff2079',
-          dark: '#0a0a0f',
+          dark: '#000000',
         },
       },
       fontFamily: {

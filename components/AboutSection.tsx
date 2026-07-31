@@ -4,23 +4,9 @@ import { motion } from 'framer-motion'
 
 export default function AboutSection() {
   return (
-    <section id="about" className="relative py-32 overflow-hidden">
+    <section id="about" className="relative py-32 overflow-hidden bg-black">
       {/* Background */}
-      <div className="absolute inset-0">
-        <div className="absolute inset-0 bg-gradient-to-b from-cyber-dark via-blue-950/10 to-cyber-dark"></div>
-        <motion.div
-          className="absolute top-1/4 left-1/4 w-96 h-96 bg-cyber-blue/10 rounded-full blur-[120px]"
-          animate={{
-            scale: [1, 1.2, 1],
-            opacity: [0.3, 0.5, 0.3],
-          }}
-          transition={{
-            duration: 8,
-            repeat: Infinity,
-            ease: 'easeInOut',
-          }}
-        />
-      </div>
+      <div className="absolute inset-0 bg-black" />
 
       <div className="relative z-10 container mx-auto px-6">
         <div className="grid md:grid-cols-2 gap-16 items-center">
