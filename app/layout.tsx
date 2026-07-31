@@ -13,9 +13,9 @@ const spaceGrotesk = Space_Grotesk({
 })
 
 export const metadata: Metadata = {
-  title: 'Motion Designer | Visual Experience Creator',
-  description: 'Between technology and imagination, I create visual experiences.',
-  keywords: ['motion design', '3D animation', 'visual effects', 'creative studio'],
+  title: 'Gilchrist Compaoré | Vidéaste & Créateur de Spots Publicitaires',
+  description: 'Montage vidéo professionnel, spots publicitaires, vidéos corporate à Ouagadougou. Services disponibles à distance.',
+  keywords: ['montage vidéo', 'spot publicitaire', 'vidéaste ouagadougou', 'production vidéo', 'burkina faso'],
 }
 
 export default function RootLayout({

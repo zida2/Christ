@@ -53,7 +53,7 @@ export default function FloatingCTA() {
             />
 
             <span className="relative z-10 flex items-center space-x-2">
-              <span>Start a Project</span>
+              <span>DÉMARRER UN PROJET</span>
               <motion.span
                 animate={{ x: [0, 5, 0] }}
                 transition={{ duration: 1, repeat: Infinity }}

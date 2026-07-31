@@ -6,45 +6,45 @@ import { useState } from 'react'
 const services = [
   {
     id: 1,
-    title: 'Motion Design',
-    description: 'Dynamic animations that bring brands to life through movement, typography, and visual storytelling.',
-    icon: '◆',
-    features: ['Brand Animation', 'Explainer Videos', 'UI/UX Animation', 'Logo Animation'],
+    title: 'Montage Vidéo',
+    description: 'Montage professionnel de vos vidéos avec effets, transitions et rythme adapté à votre message.',
+    icon: '🎬',
+    features: ['Montage Pro', 'Effets Visuels', 'Transitions Fluides', 'Color Grading'],
   },
   {
     id: 2,
-    title: '3D Animation',
-    description: 'Photorealistic 3D content and abstract visual experiences using cutting-edge rendering technology.',
-    icon: '◇',
-    features: ['Product Visualization', 'Character Animation', 'Architectural Viz', 'Abstract Art'],
+    title: 'Spots Publicitaires',
+    description: 'Création de spots TV et web percutants pour promouvoir vos produits et services.',
+    icon: '📺',
+    features: ['Spots TV', 'Publicités Web', 'Vidéos Facebook/Instagram', 'YouTube Ads'],
   },
   {
     id: 3,
-    title: 'Visual Effects',
-    description: 'Hollywood-grade VFX that seamlessly blend reality with imagination for film and advertising.',
-    icon: '◈',
-    features: ['Compositing', 'Green Screen', 'Particle Effects', 'Color Grading'],
+    title: 'Vidéos Corporate',
+    description: 'Vidéos de présentation d\'entreprise, témoignages clients et communication institutionnelle.',
+    icon: '🏢',
+    features: ['Présentation Entreprise', 'Témoignages', 'Rapports Annuels', 'Formation'],
   },
   {
     id: 4,
-    title: 'Brand Animation',
-    description: 'Complete brand identity systems brought to life through cohesive motion design languages.',
-    icon: '◉',
-    features: ['Brand Guidelines', 'Motion Systems', 'Social Templates', 'Style Frames'],
+    title: 'Clips Musicaux',
+    description: 'Réalisation et montage de clips vidéo pour artistes avec effets créatifs et color grading.',
+    icon: '🎵',
+    features: ['Clips Vidéo', 'Lyric Videos', 'Teasers', 'Behind The Scenes'],
   },
   {
     id: 5,
-    title: 'Advertisement Films',
-    description: 'Cinematic commercials that captivate audiences and drive engagement across all platforms.',
-    icon: '◊',
-    features: ['TV Commercials', 'Digital Ads', 'Social Media', 'Viral Content'],
+    title: 'Couverture Événements',
+    description: 'Captation et montage d\'événements : mariages, conférences, festivals, cérémonies.',
+    icon: '🎉',
+    features: ['Mariages', 'Conférences', 'Festivals', 'Cérémonies Officielles'],
   },
   {
     id: 6,
-    title: 'Social Media Content',
-    description: 'Scroll-stopping content optimized for Instagram, TikTok, YouTube, and emerging platforms.',
-    icon: '◐',
-    features: ['Reels & Stories', 'Video Editing', 'Thumbnails', 'Series Production'],
+    title: 'Vidéos Réseaux Sociaux',
+    description: 'Contenus courts et percutants optimisés pour Facebook, Instagram, TikTok et YouTube.',
+    icon: '📱',
+    features: ['Reels Instagram', 'TikTok Videos', 'Stories', 'YouTube Shorts'],
   },
 ]
 
@@ -71,15 +71,15 @@ export default function ServicesSection() {
             viewport={{ once: true }}
             className="inline-block mb-6"
           >
-            <span className="text-cyber-purple text-sm tracking-[0.3em] font-semibold">SERVICES</span>
+            <span className="text-cyber-purple text-sm tracking-[0.3em] font-semibold">MES SERVICES</span>
           </motion.div>
           
           <h2 className="text-6xl md:text-8xl font-display font-bold mb-6">
-            <span className="gradient-text">What I Create</span>
+            <span className="gradient-text">Services</span>
           </h2>
           
           <p className="text-xl text-white/60 max-w-2xl mx-auto">
-            Comprehensive visual solutions for brands that dare to stand out
+            Solutions vidéo complètes pour entreprises, artistes et organisations
           </p>
         </motion.div>
 

@@ -6,63 +6,63 @@ import { useState } from 'react'
 const projects = [
   {
     id: 1,
-    title: 'QUANTUM DREAMS',
-    client: 'Apple Vision Pro',
-    concept: 'Immersive spatial computing experience blending reality with digital art',
-    tools: ['After Effects', 'Cinema 4D', 'Unreal Engine', 'Blender'],
-    category: 'Brand Experience',
+    title: 'SPOT CORIS BANK',
+    client: 'Coris Bank International',
+    concept: 'Spot publicitaire TV 30s pour campagne services bancaires digitaux',
+    tools: ['Premiere Pro', 'After Effects', 'DaVinci Resolve'],
+    category: 'Spot Publicitaire',
     color: 'from-cyber-blue to-blue-600',
-    thumbnail: '/projects/quantum.jpg',
+    thumbnail: '/projects/coris.jpg',
   },
   {
     id: 2,
-    title: 'NEON ODYSSEY',
-    client: 'Netflix Original',
-    concept: 'Cinematic title sequence for sci-fi thriller series',
-    tools: ['Cinema 4D', 'After Effects', 'Premiere Pro'],
-    category: 'Title Sequence',
+    title: 'ONATEL CORPORATE',
+    client: 'Onatel',
+    concept: 'Vidéo corporate présentant les services de télécommunication',
+    tools: ['Premiere Pro', 'After Effects', 'Audition'],
+    category: 'Vidéo Corporate',
     color: 'from-cyber-purple to-purple-600',
-    thumbnail: '/projects/neon.jpg',
+    thumbnail: '/projects/onatel.jpg',
   },
   {
     id: 3,
-    title: 'ELECTRIC SOUL',
-    client: 'Nike Innovation',
-    concept: 'Dynamic product reveal combining fashion and future technology',
-    tools: ['Blender', 'Unreal Engine', 'After Effects'],
-    category: 'Commercial',
+    title: 'EVENT PROMO FESPACO',
+    client: 'FESPACO 2024',
+    concept: 'Vidéo promotionnelle pour le festival panafricain du cinéma',
+    tools: ['Premiere Pro', 'After Effects', 'Photoshop'],
+    category: 'Événementiel',
     color: 'from-cyber-pink to-pink-600',
-    thumbnail: '/projects/electric.jpg',
+    thumbnail: '/projects/fespaco.jpg',
   },
   {
     id: 4,
-    title: 'DIGITAL GENESIS',
-    client: 'Tesla AI Division',
-    concept: 'Abstract visualization of neural networks and machine learning',
-    tools: ['Houdini', 'Cinema 4D', 'After Effects'],
-    category: 'Tech Visualization',
+    title: 'CAMPAGNE ONG',
+    client: 'Plan International',
+    concept: 'Vidéo de sensibilisation sur l\'éducation des jeunes filles',
+    tools: ['Premiere Pro', 'After Effects', 'Illustrator'],
+    category: 'ONG / Sensibilisation',
     color: 'from-green-400 to-emerald-600',
-    thumbnail: '/projects/genesis.jpg',
+    thumbnail: '/projects/plan.jpg',
   },
   {
     id: 5,
-    title: 'CHROME HEARTS',
-    client: 'Sony PlayStation',
-    concept: 'Next-gen gaming trailer with photorealistic CGI',
-    tools: ['Unreal Engine', 'Maya', 'After Effects'],
-    category: 'Gaming',
+    title: 'CLIP MUSICAL',
+    client: 'Artiste Local',
+    concept: 'Clip vidéo avec effets visuels et color grading professionnel',
+    tools: ['Premiere Pro', 'DaVinci Resolve', 'After Effects'],
+    category: 'Clip Musical',
     color: 'from-blue-500 to-indigo-600',
-    thumbnail: '/projects/chrome.jpg',
+    thumbnail: '/projects/music.jpg',
   },
   {
     id: 6,
-    title: 'LIQUID MEMORIES',
-    client: 'Spotify Premium',
-    concept: 'Abstract music visualization using fluid dynamics',
-    tools: ['Blender', 'After Effects', 'Premiere Pro'],
-    category: 'Music Video',
+    title: 'PRÉSENTATION PRODUIT',
+    client: 'Entreprise Tech BF',
+    concept: 'Vidéo de présentation produit avec animation motion design',
+    tools: ['After Effects', 'Premiere Pro', 'Illustrator'],
+    category: 'Marketing Produit',
     color: 'from-purple-500 to-pink-600',
-    thumbnail: '/projects/liquid.jpg',
+    thumbnail: '/projects/product.jpg',
   },
 ]
 
@@ -89,15 +89,15 @@ export default function PortfolioSection() {
             viewport={{ once: true }}
             className="inline-block mb-6"
           >
-            <span className="text-cyber-blue text-sm tracking-[0.3em] font-semibold">MOTION PROJECTS</span>
+            <span className="text-cyber-blue text-sm tracking-[0.3em] font-semibold">MES RÉALISATIONS</span>
           </motion.div>
           
           <h2 className="text-6xl md:text-8xl font-display font-bold mb-6">
-            <span className="gradient-text">Featured Work</span>
+            <span className="gradient-text">Portfolio</span>
           </h2>
           
           <p className="text-xl text-white/60 max-w-2xl mx-auto">
-            A collection of visual experiences crafted for world-leading brands
+            Découvrez mes créations vidéo pour entreprises et institutions au Burkina Faso
           </p>
         </motion.div>
 

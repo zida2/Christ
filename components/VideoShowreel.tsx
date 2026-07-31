@@ -30,11 +30,11 @@ export default function VideoShowreel() {
           </motion.div>
           
           <h2 className="text-6xl md:text-8xl font-display font-bold mb-6">
-            <span className="gradient-text">Watch My Work</span>
+            <span className="gradient-text">Mon Showreel</span>
           </h2>
           
           <p className="text-xl text-white/60 max-w-2xl mx-auto">
-            3 minutes of pure visual storytelling
+            Découvrez un aperçu de mes meilleures créations vidéo
           </p>
         </motion.div>
 
@@ -133,10 +133,10 @@ export default function VideoShowreel() {
           className="grid grid-cols-2 md:grid-cols-4 gap-8 mt-20 max-w-4xl mx-auto"
         >
           {[
-            { number: '500+', label: 'Projects Completed' },
-            { number: '50+', label: 'Global Brands' },
-            { number: '15', label: 'Awards Won' },
-            { number: '10+', label: 'Years Experience' },
+            { number: '100+', label: 'Projets Réalisés' },
+            { number: '50+', label: 'Clients Satisfaits' },
+            { number: '15', label: 'Spots Publicitaires' },
+            { number: '5+', label: 'Années d\'Expérience' },
           ].map((stat, i) => (
             <motion.div
               key={i}

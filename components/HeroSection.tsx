@@ -31,9 +31,12 @@ export default function HeroSection() {
           transition={{ duration: 0.8 }}
           className="mb-8"
         >
-          <h1 className="text-7xl md:text-9xl font-display font-bold gradient-text tracking-tighter">
-            MOTION
+          <h1 className="text-5xl md:text-7xl font-display font-bold gradient-text tracking-tight">
+            GILCHRIST COMPAORÉ
           </h1>
+          <p className="text-xl md:text-2xl text-cyber-blue mt-4 tracking-wide">
+            Vidéaste Professionnel
+          </p>
         </motion.div>
 
         {/* Main Quote */}
@@ -44,13 +47,11 @@ export default function HeroSection() {
           className="mb-12 max-w-4xl mx-auto"
         >
           <p className="text-2xl md:text-4xl font-light leading-tight tracking-wide">
-            <span className="text-white/60">I DON&apos;T CREATE </span>
-            <span className="glow-blue font-semibold">MOTION</span>
-            <span className="text-white/60">.</span>
+            <span className="text-white/60">Je transforme vos </span>
+            <span className="glow-blue font-semibold">IDÉES</span>
             <br />
-            <span className="text-white/60">I CREATE </span>
-            <span className="glow-purple font-semibold">EMOTIONS</span>
-            <span className="text-white/60">.</span>
+            <span className="text-white/60">en </span>
+            <span className="glow-purple font-semibold">VIDÉOS PERCUTANTES</span>
           </p>
         </motion.div>
 
@@ -61,7 +62,7 @@ export default function HeroSection() {
           transition={{ duration: 0.8, delay: 0.6 }}
           className="text-lg md:text-xl text-white/50 mb-16 font-light tracking-wider"
         >
-          Visual Experience Creator • 3D Artist • Motion Designer
+          Montage Vidéo • Spots Publicitaires • Production Vidéo • Ouagadougou, Burkina Faso
         </motion.p>
 
         {/* CTA Button */}
@@ -85,7 +86,7 @@ export default function HeroSection() {
             />
             
             <span className="relative z-10 flex items-center space-x-3">
-              <span>ENTER THE EXPERIENCE</span>
+              <span>DÉCOUVRIR MON TRAVAIL</span>
               <motion.span
                 animate={{ x: [0, 5, 0] }}
                 transition={{ duration: 1.5, repeat: Infinity }}

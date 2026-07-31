@@ -41,16 +41,14 @@ export default function ContactSection() {
             </motion.div>
 
             <h2 className="text-6xl md:text-8xl font-display font-bold mb-8">
-              <span className="gradient-text">Let's create</span>
+              <span className="gradient-text">Travaillons</span>
               <br />
-              <span className="text-white">something</span>
-              <br />
-              <span className="glow-purple">impossible.</span>
+              <span className="text-white">ensemble</span>
             </h2>
 
             <p className="text-xl text-white/60 max-w-2xl mx-auto">
-              Ready to bring your vision to life? Let's collaborate and create visual experiences 
-              that transcend the ordinary.
+              Prêt à donner vie à votre projet vidéo ? Contactez-moi pour discuter de vos besoins.
+              Services disponibles à Ouagadougou et à distance.
             </p>
           </motion.div>
 
@@ -65,13 +63,13 @@ export default function ContactSection() {
             >
               <form onSubmit={handleSubmit} className="space-y-6">
                 <div>
-                  <label className="block text-sm text-white/60 mb-2">Name</label>
+                  <label className="block text-sm text-white/60 mb-2">Nom</label>
                   <input
                     type="text"
                     value={formData.name}
                     onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                     className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg text-white focus:border-cyber-blue focus:outline-none transition-colors duration-300"
-                    placeholder="Your name"
+                    placeholder="Votre nom"
                     required
                   />
                 </div>
@@ -83,26 +81,26 @@ export default function ContactSection() {
                     value={formData.email}
                     onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                     className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg text-white focus:border-cyber-blue focus:outline-none transition-colors duration-300"
-                    placeholder="your@email.com"
+                    placeholder="votre@email.com"
                     required
                   />
                 </div>
 
                 <div>
-                  <label className="block text-sm text-white/60 mb-2">Project Type</label>
+                  <label className="block text-sm text-white/60 mb-2">Type de Projet</label>
                   <select
                     value={formData.project}
                     onChange={(e) => setFormData({ ...formData, project: e.target.value })}
                     className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg text-white focus:border-cyber-blue focus:outline-none transition-colors duration-300"
                     required
                   >
-                    <option value="">Select a service</option>
-                    <option value="motion-design">Motion Design</option>
-                    <option value="3d-animation">3D Animation</option>
-                    <option value="vfx">Visual Effects</option>
-                    <option value="brand-animation">Brand Animation</option>
-                    <option value="commercial">Advertisement Film</option>
-                    <option value="social-media">Social Media Content</option>
+                    <option value="">Sélectionnez un service</option>
+                    <option value="montage-video">Montage Vidéo</option>
+                    <option value="spot-publicitaire">Spot Publicitaire</option>
+                    <option value="video-corporate">Vidéo Corporate</option>
+                    <option value="clip-musical">Clip Musical</option>
+                    <option value="evenement">Couverture Événement</option>
+                    <option value="reseaux-sociaux">Vidéo Réseaux Sociaux</option>
                   </select>
                 </div>
 
@@ -113,7 +111,7 @@ export default function ContactSection() {
                     onChange={(e) => setFormData({ ...formData, message: e.target.value })}
                     rows={4}
                     className="w-full px-4 py-3 bg-white/5 border border-white/10 rounded-lg text-white focus:border-cyber-blue focus:outline-none transition-colors duration-300 resize-none"
-                    placeholder="Tell me about your project..."
+                    placeholder="Parlez-moi de votre projet..."
                     required
                   />
                 </div>
@@ -138,47 +136,49 @@ export default function ContactSection() {
               className="space-y-8"
             >
               <div className="glass rounded-2xl p-8">
-                <h3 className="text-2xl font-bold mb-6 gradient-text">Get in Touch</h3>
+                <h3 className="text-2xl font-bold mb-6 gradient-text">Contactez-moi</h3>
                 
                 <div className="space-y-6">
                   <div>
                     <p className="text-sm text-white/40 mb-1">Email</p>
-                    <a href="mailto:hello@motionartist.com" className="text-white hover:text-cyber-blue transition-colors duration-300">
-                      hello@motionartist.com
+                    <a href="mailto:compaoregilchrist@gmail.com" className="text-white hover:text-cyber-blue transition-colors duration-300 break-all">
+                      compaoregilchrist@gmail.com
                     </a>
                   </div>
 
                   <div>
-                    <p className="text-sm text-white/40 mb-1">Phone</p>
-                    <a href="tel:+1234567890" className="text-white hover:text-cyber-blue transition-colors duration-300">
-                      +1 (234) 567-890
+                    <p className="text-sm text-white/40 mb-1">WhatsApp</p>
+                    <a href="https://wa.me/22664938829" target="_blank" rel="noopener noreferrer" className="text-white hover:text-cyber-blue transition-colors duration-300">
+                      +226 64 93 88 29
                     </a>
                   </div>
 
                   <div>
-                    <p className="text-sm text-white/40 mb-1">Location</p>
-                    <p className="text-white">Los Angeles, CA</p>
+                    <p className="text-sm text-white/40 mb-1">Localisation</p>
+                    <p className="text-white">Ouagadougou, Burkina Faso</p>
+                    <p className="text-sm text-cyber-purple mt-1">Services à distance disponibles</p>
                   </div>
                 </div>
               </div>
 
               <div className="glass rounded-2xl p-8">
-                <h3 className="text-xl font-bold mb-4 text-white">Follow The Journey</h3>
+                <h3 className="text-xl font-bold mb-4 text-white">Suivez-moi</h3>
                 
                 <div className="grid grid-cols-2 gap-4">
                   {[
-                    { name: 'Behance', url: '#' },
-                    { name: 'Dribbble', url: '#' },
-                    { name: 'Instagram', url: '#' },
-                    { name: 'Twitter', url: '#' },
+                    { name: 'Facebook', url: '#', icon: '📘' },
+                    { name: 'Instagram', url: '#', icon: '📷' },
+                    { name: 'YouTube', url: '#', icon: '▶️' },
+                    { name: 'TikTok', url: '#', icon: '🎵' },
                   ].map((social) => (
                     <motion.a
                       key={social.name}
                       href={social.url}
                       whileHover={{ scale: 1.05, y: -2 }}
-                      className="px-4 py-3 bg-white/5 border border-white/10 rounded-lg text-center text-sm text-white hover:border-cyber-purple hover:text-cyber-purple transition-all duration-300"
+                      className="px-4 py-3 bg-white/5 border border-white/10 rounded-lg text-center text-sm text-white hover:border-cyber-purple hover:text-cyber-purple transition-all duration-300 flex items-center justify-center space-x-2"
                     >
-                      {social.name}
+                      <span>{social.icon}</span>
+                      <span>{social.name}</span>
                     </motion.a>
                   ))}
                 </div>
@@ -186,8 +186,8 @@ export default function ContactSection() {
 
               <div className="glass rounded-2xl p-8">
                 <p className="text-white/60 text-sm leading-relaxed">
-                  Available for freelance projects, collaborations, and full-time opportunities. 
-                  Response time: 24-48 hours.
+                  Disponible pour projets freelance, collaborations entreprises et ONG. 
+                  Réponse sous 24-48 heures. Devis gratuit sur demande.
                 </p>
               </div>
             </motion.div>
@@ -201,10 +201,10 @@ export default function ContactSection() {
             className="text-center pt-16 border-t border-white/10"
           >
             <p className="text-white/40 text-sm mb-4">
-              © 2024 Motion Designer. All rights reserved.
+              © 2024 Gilchrist Compaoré. Tous droits réservés.
             </p>
             <p className="text-white/20 text-xs">
-              Crafted with passion and code
+              Vidéaste Professionnel | Ouagadougou, Burkina Faso
             </p>
           </motion.div>
         </div>
